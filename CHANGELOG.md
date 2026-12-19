@@ -6,6 +6,20 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+## [2.5.3] - 2026-12-19
+
+- Merge pull request #128 from stanleygomes/chore/remove-jetbrains
+- chore: remove plugin jetbrains descontinuado
+- fix(deps): corrige novas vulnerabilidades do npm audit
+- fix(deps): corrige vulnerabilidades apontadas pelo npm audit
+- chore: importa plugin jetbrains descontinuado em jetbrains/
+- Merge pull request #116 from stanleygomes/ci/pin-ubuntu-runner
+- Merge pull request #115 from stanleygomes/release/v2.5.2
+- ci: pin runners to ubuntu-26.04
+- docs: update README with formatting improvements and corrected asset paths
+- chore: remove vscode extension
+
+
 ## [2.5.2] - 2026-10-19
 
 - Merge pull request #114 from stanleygomes/refactor/remove-unused-helpers
