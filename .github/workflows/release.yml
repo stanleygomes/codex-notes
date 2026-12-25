@@ -9,6 +9,8 @@ concurrency:
 
 jobs:
   prepare_release:
+    # Deploy só da master, como em todos os projetos
+    if: github.ref == 'refs/heads/master'
     name: Prepare Release
     runs-on: ubuntu-26.04
     permissions:
